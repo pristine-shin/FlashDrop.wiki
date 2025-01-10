@@ -1,6 +1,7 @@
 # **Database Schema**
 
-![flashdrop-database-schema](FlashDrop-Schema.png)
+![FlashDrop-Schema](https://github.com/user-attachments/assets/e5ff9a93-ce85-4187-a4c9-f1203659735e)
+
 
 ## `users`
 
